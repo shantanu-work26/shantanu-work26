@@ -1,7 +1,7 @@
 <p align="center">
   <img src="Github%20banner.png" width="100%" alt="Shantanu Dambhare — Aspiring Data Analyst">
 </p>
-# Hi, I'm Shantanu Dambhare 👋
+Hi, I'm Shantanu Dambhare 👋
 
 ### Aspiring Data Analyst | Python | SQL | Power BI | Excel
 
