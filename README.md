@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="about-shantanu.png" width="100%" alt="Shantanu Dambhare — Aspiring Data Analyst">
+</p>
 # Hi, I'm Shantanu Dambhare 👋
 
 ### Aspiring Data Analyst | Python | SQL | Power BI | Excel
